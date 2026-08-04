@@ -1,0 +1,90 @@
+{
+  "solucion": "recomendacion_productos",
+  "version": "1.0",
+  "generado_utc": "2026-08-03T05:08:57.613664+00:00",
+  "dataset": "recomendacion_transacciones_agrupadas.csv",
+  "vista_origen": "core.v_ml_recomendacion_agrupada_completa",
+  "algoritmo": "FP-Growth y reglas de asociación",
+  "parametros": {
+    "min_support": 0.02,
+    "min_confidence": 0.25,
+    "min_lift": 1.0,
+    "max_len": 3
+  },
+  "resumen_evaluacion": {
+    "reglas_utiles": 6,
+    "support_promedio": 0.02335505896958411,
+    "confidence_promedio": 0.28583863583863584,
+    "lift_promedio": 2.230895426733743,
+    "cobertura": 0.21834264432029796,
+    "consecuentes_distintos": 5
+  },
+  "reglas": [
+    {
+      "antecedentes": [
+        "Papas"
+      ],
+      "consecuentes": [
+        "Queso extra"
+      ],
+      "support": 0.025139664804469275,
+      "confidence": 0.32727272727272727,
+      "lift": 2.5750249750249754
+    },
+    {
+      "antecedentes": [
+        "Hawaiana (Grande 12\")"
+      ],
+      "consecuentes": [
+        "Azteca (Grande 12\")"
+      ],
+      "support": 0.02653631284916201,
+      "confidence": 0.25675675675675674,
+      "lift": 2.397884841363102
+    },
+    {
+      "antecedentes": [
+        "Queso"
+      ],
+      "consecuentes": [
+        "Piña extra"
+      ],
+      "support": 0.023277467411545624,
+      "confidence": 0.2958579881656805,
+      "lift": 2.1989721750168916
+    },
+    {
+      "antecedentes": [
+        "Papas"
+      ],
+      "consecuentes": [
+        "Jamón extra"
+      ],
+      "support": 0.021880819366852888,
+      "confidence": 0.28484848484848485,
+      "lift": 2.154417413572343
+    },
+    {
+      "antecedentes": [
+        "Queso"
+      ],
+      "consecuentes": [
+        "Pepperoni extra"
+      ],
+      "support": 0.02281191806331471,
+      "confidence": 0.28994082840236685,
+      "lift": 2.0899090584170605
+    },
+    {
+      "antecedentes": [
+        "Queso"
+      ],
+      "consecuentes": [
+        "Jamón extra"
+      ],
+      "support": 0.020484171322160148,
+      "confidence": 0.2603550295857988,
+      "lift": 1.969164097008084
+    }
+  ]
+}

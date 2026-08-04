@@ -1,0 +1,25 @@
+{
+  "solucion": "regresion_pizzas_diarias",
+  "version": "1.0",
+  "generado_utc": "2026-08-03T05:08:41.218375+00:00",
+  "dataset": "regresion_pizzas_diarias.csv",
+  "vista_origen": "core.v_ml_regresion_pizzas_diarias",
+  "modelo": "Regresión lineal",
+  "variables_entrada": [
+    "mes_num",
+    "dia_semana_num",
+    "es_fin_semana",
+    "pizzas_dia_anterior",
+    "pizzas_hace_7_dias",
+    "promedio_7_dias"
+  ],
+  "variable_objetivo": "total_pizzas_vendidas",
+  "unidad_salida": "pizzas por día",
+  "criterio_seleccion": "Menor MAE entre modelos entrenados",
+  "metricas_prueba": {
+    "MAE": 5.236957000552505,
+    "RMSE": 6.907210654159651,
+    "R2": 0.12742551072303387,
+    "mejora_mae_vs_linea_base_pct": 27.666339771374243
+  }
+}

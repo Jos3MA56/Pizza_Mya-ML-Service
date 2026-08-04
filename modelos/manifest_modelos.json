@@ -1,0 +1,148 @@
+{
+  "project": "Pizza Mya",
+  "version": "1.0.0",
+  "generated_at_utc": "2026-08-03T05:27:50.417428+00:00",
+  "artifacts": {
+    "clasificacion_entrega_pipeline.joblib": {
+      "file": "clasificacion_entrega_pipeline.joblib",
+      "exists": true,
+      "valid": true,
+      "size_bytes": 5575,
+      "sha256": "fae30f18eebed80e6e7c96576414342f5976c3cdc4e48f4fa2a5e3a9310a00d8",
+      "content": {
+        "object_type": "Pipeline",
+        "has_predict": true,
+        "has_predict_proba": true,
+        "pipeline_steps": [
+          "preparacion",
+          "modelo"
+        ]
+      }
+    },
+    "clasificacion_entrega_metadata.json": {
+      "file": "clasificacion_entrega_metadata.json",
+      "exists": true,
+      "valid": true,
+      "size_bytes": 858,
+      "sha256": "3aa11d69d7d8612797503741ac5c2a675cb0b39f4af327fe39d6be9e5234f5fc",
+      "content": {
+        "solution": "clasificacion_entrega",
+        "model_name": "Regresión logística",
+        "features": [
+          "mes_num",
+          "dia_semana_num",
+          "hora_decimal",
+          "es_fin_semana",
+          "tipo_pedido",
+          "cantidad_items",
+          "zona_entrega",
+          "carga_trabajo"
+        ],
+        "target": "entrega_tarde",
+        "classes": {
+          "0": "A_TIEMPO",
+          "1": "TARDE"
+        },
+        "metrics": {
+          "accuracy": 0.5959183673469388,
+          "precision_tarde": 0.5935672514619883,
+          "recall_tarde": 0.7748091603053435,
+          "f1_tarde": 0.6721854304635762,
+          "roc_auc": 0.5979643765903309
+        }
+      }
+    },
+    "regresion_pizzas_pipeline.joblib": {
+      "file": "regresion_pizzas_pipeline.joblib",
+      "exists": true,
+      "valid": true,
+      "size_bytes": 1982,
+      "sha256": "e07d85190df550f391c139759850b1eb4f9799418e017e9bd1129fe55e772618",
+      "content": {
+        "object_type": "Pipeline",
+        "has_predict": true,
+        "pipeline_steps": [
+          "imputacion",
+          "escalado",
+          "modelo"
+        ]
+      }
+    },
+    "regresion_pizzas_metadata.json": {
+      "file": "regresion_pizzas_metadata.json",
+      "exists": true,
+      "valid": true,
+      "size_bytes": 762,
+      "sha256": "cb187e92ae112ef860a19f894cecbc1ed58d7295497574da8688b9e26b00adcf",
+      "content": {
+        "solution": "regresion_pizzas_diarias",
+        "model_name": "Regresión lineal",
+        "features": [
+          "mes_num",
+          "dia_semana_num",
+          "es_fin_semana",
+          "pizzas_dia_anterior",
+          "pizzas_hace_7_dias",
+          "promedio_7_dias"
+        ],
+        "target": "total_pizzas_vendidas",
+        "output_unit": "pizzas por día",
+        "metrics": {
+          "MAE": 5.236957000552505,
+          "RMSE": 6.907210654159651,
+          "R2": 0.12742551072303387,
+          "mejora_mae_vs_linea_base_pct": 27.666339771374243
+        }
+      }
+    },
+    "reglas_recomendacion.json": {
+      "file": "reglas_recomendacion.json",
+      "exists": true,
+      "valid": true,
+      "size_bytes": 2174,
+      "sha256": "d75a1ba88a9f9d033f510d7d68b663d4ad5a3591264387326fed8254d2cca80f",
+      "content": {
+        "solution": "recomendacion_productos",
+        "algorithm": "FP-Growth y reglas de asociación",
+        "parameters": {
+          "min_support": 0.02,
+          "min_confidence": 0.25,
+          "min_lift": 1.0,
+          "max_len": 3
+        },
+        "evaluation": {
+          "reglas_utiles": 6,
+          "support_promedio": 0.02335505896958411,
+          "confidence_promedio": 0.28583863583863584,
+          "lift_promedio": 2.230895426733743,
+          "cobertura": 0.21834264432029796,
+          "consecuentes_distintos": 5
+        },
+        "rules_count": 6
+      }
+    },
+    "productos_recomendacion.json": {
+      "file": "productos_recomendacion.json",
+      "exists": true,
+      "valid": true,
+      "size_bytes": 3766,
+      "sha256": "5c480933dcfc7e49c80d7aabccdc1c3a0bea3c99759deac1584c988cbaa79f50",
+      "content": {
+        "products_count": 115,
+        "first_products": [
+          "3 Quesos (Grande 12\")",
+          "3 Quesos (Grande 12\") (Grande)",
+          "3 Quesos (Individual 14\")",
+          "3 Quesos (Individual 14\") (Individual)",
+          "3 Quesos (Mediana 16\")",
+          "3 Quesos (Mediana 16\") (Mediana)",
+          "Agua Ciel",
+          "Agua Ciel (1 L)",
+          "Agua Ciel (600 ml)",
+          "Alitas (16 pzas)"
+        ]
+      }
+    }
+  },
+  "valid": true
+}

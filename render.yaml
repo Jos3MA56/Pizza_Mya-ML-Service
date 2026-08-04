@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: pizza-mya-ml-service
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: ML_MODELS_DIR
+        value: /app/modelos
+      - key: ML_SERVICE_TOKEN
+        sync: false

@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "classification": {
+    "model": "clasificacion_entrega_pipeline.joblib",
+    "metadata": "clasificacion_entrega_metadata.json"
+  },
+  "regression": {
+    "model": "regresion_pizzas_pipeline.joblib",
+    "metadata": "regresion_pizzas_metadata.json"
+  },
+  "recommendation": {
+    "rules": "reglas_recomendacion.json",
+    "catalog": "productos_recomendacion.json"
+  },
+  "manifest": "manifest_modelos.json"
+}
